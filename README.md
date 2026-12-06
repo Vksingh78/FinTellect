@@ -106,3 +106,31 @@ adb reverse tcp:5000 tcp:5000
 
 ## Disclaimer
 FinTellect is an academic prototype. It is not a licensed financial advisory tool. Predictions can be wrong, so do not use them as the only basis for investment decisions.
+
+### Actual vs Predicted Price
+Blue line = actual price, red line = model prediction.
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/results/TCS_Result.png" width="100%"><br><b>TCS</b> (R² = 0.9249)</td>
+    <td align="center"><img src="docs/results/INFY_Result.png" width="100%"><br><b>INFY</b> (R² = 0.9105)</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/results/HDFCBANK_Result.png" width="100%"><br><b>HDFCBANK</b> (R² = 0.8392)</td>
+    <td align="center"><img src="docs/results/ICICIBANK_Result.png" width="100%"><br><b>ICICIBANK</b> (R² = 0.8610)</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/results/SBIN_Result.png" width="100%"><br><b>SBIN</b> (R² = 0.8250)</td>
+    <td align="center"><img src="docs/results/RELIANCE_Result.png" width="100%"><br><b>RELIANCE</b> (R² = 0.9312)</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/results/ITC_Result.png" width="100%"><br><b>ITC</b> (R² = 0.9010)</td>
+    <td align="center"><img src="docs/results/HINDUNILVR_Result.png" width="100%"><br><b>HINDUNILVR</b> (R² = 0.9150)</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/results/MARUTI_Result.png" width="100%"><br><b>MARUTI</b> (R² = 0.8450)</td>
+    <td align="center"><img src="docs/results/BAJFINANCE_Result.png" width="100%"><br><b>BAJFINANCE</b> (R² = 0.8900)</td>
+  </tr>
+</table>
+
+The predicted line follows the actual trend in all 10 stocks. A few stocks show a small steady offset (TCS and RELIANCE slightly above, ICICIBANK, HDFCBANK and ITC slightly below the actual price).
